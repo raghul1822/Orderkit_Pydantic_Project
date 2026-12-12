@@ -1,7 +1,11 @@
 # Orderkit_Pydantic_Project
 
-This is my learning project for Pydantic. I built it while working through a Pydantic crash course, then extended it with an order-processing domain, validated configuration, and parsing of structured LLM output. The code is tested and linted, and the tests run without an API key.
+![Python](https://img.shields.io/badge/python-3.12-blue?logo=python&logoColor=white)
+![Pydantic](https://img.shields.io/badge/pydantic-v2-E92063)
+![uv](https://img.shields.io/badge/uv-package%20manager-DE5FE9)
+![Ruff](https://img.shields.io/badge/lint-ruff-D7FF64?logoColor=black)
 
+This is my learning project for Pydantic. I built it while working through a Pydantic crash course, then extended it with an order-processing domain, validated configuration, and parsing of structured LLM output. The code is tested and linted, and the tests run without an API key.
 
 ## What's inside
 
