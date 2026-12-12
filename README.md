@@ -1,7 +1,7 @@
-# orderkit
+# Orderkit_Pydantic_Project
 
-A small order-processing package that uses Pydantic for validation at every boundary:
-API input, configuration, and LLM output.
+This is my learning project for Pydantic. I built it while working through a Pydantic crash course, then extended it with an order-processing domain, validated configuration, and parsing of structured LLM output. The code is tested and linted, and the tests run without an API key.
+
 
 ## What's inside
 
